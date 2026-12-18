@@ -16,11 +16,13 @@ rust-version = { workspace = true }
 anyhow = { workspace = true }
 disktest-rawio = { workspace = true }
 jiff = { workspace = true }
-libc = { workspace = true }
 movavg = { workspace = true }
 rand = { workspace = true }
 rand_chacha = { workspace = true }
 ring = { workspace = true }
+
+[target.'cfg(not(target_os="windows"))'.dependencies]
+libc = { workspace = true }
 
 [dev-dependencies]
 tempfile = { workspace = true }
