@@ -15,8 +15,8 @@ mod args;
 
 use anyhow as ah;
 use args::{Args, parse_args};
-use chrono::prelude::*;
 use disktest_lib::{Disktest, DisktestFile, DisktestQuiet};
+use jiff::ZonedDateTime;
 use std::{
     env::args_os,
     sync::{Arc, atomic::AtomicBool},
@@ -82,7 +82,7 @@ fn main() -> ah::Result<()> {
     let mut result = Ok(());
     for round in args.start_round..args.rounds {
         if args.rounds > 1 {
-            let tod = Local::now().format("%F %R");
+            let tod = ZonedDateTime::now().strftime("%F %R");
             let end = if args.rounds == u64::MAX {
                 "inf]".to_string()
             } else {

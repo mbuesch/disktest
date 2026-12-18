@@ -14,8 +14,8 @@ rust-version = { workspace = true }
 
 [dependencies]
 anyhow = { workspace = true }
-chrono = { workspace = true }
 disktest-rawio = { workspace = true }
+jiff = { workspace = true }
 libc = { workspace = true }
 movavg = { workspace = true }
 rand = { workspace = true }

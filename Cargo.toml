@@ -19,8 +19,8 @@ version = "2.1.0"
 
 [workspace.dependencies]
 anyhow = "1"
-chrono = "0.4"
 clap = { version = "4", features = [ "derive", "color", "wrap_help" ] }
+jiff = "1"
 libc = "0.2"
 movavg = "3"
 rand = "0.10"

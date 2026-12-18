@@ -12,8 +12,8 @@
 use crate::stream_aggregator::{DtStreamAgg, DtStreamAggChunk};
 use crate::util::{Hhmmss as _, prettybytes};
 use anyhow::{self as ah, Context as _};
-use chrono::prelude::*;
 use disktest_rawio::{DEFAULT_SECTOR_SIZE, RawIo, RawIoOsIntf as _, RawIoResult};
+use jiff::ZonedDateTime;
 use movavg::MovAvg;
 use std::cmp::min;
 use std::path::{Path, PathBuf};
@@ -287,7 +287,7 @@ impl Disktest {
                 let expired = now.duration_since(self.log_time).as_secs() >= LOG_SEC_THRES;
 
                 if (expired && self.quiet_level == DisktestQuiet::Normal) || final_step {
-                    let tod = Local::now().format("%R");
+                    let tod = ZonedDateTime::now().strftime("%R");
 
                     let dur_elapsed = now - self.begin_time;
 
