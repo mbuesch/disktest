@@ -164,7 +164,7 @@ dependencies = [
 
 [[package]]
 name = "disktest"
-version = "2.1.0"
+version = "2.2.0"
 dependencies = [
  "anyhow",
  "clap",
@@ -175,7 +175,7 @@ dependencies = [
 
 [[package]]
 name = "disktest-lib"
-version = "2.1.0"
+version = "2.2.0"
 dependencies = [
  "anyhow",
  "disktest-rawio",
@@ -190,7 +190,7 @@ dependencies = [
 
 [[package]]
 name = "disktest-rawio"
-version = "2.1.0"
+version = "2.2.0"
 dependencies = [
  "anyhow",
  "libc",
