@@ -15,14 +15,12 @@ rust-version = { workspace = true }
 [dependencies]
 anyhow = { workspace = true }
 chrono = { workspace = true }
-clap = { workspace = true }
 disktest-rawio = { workspace = true }
 libc = { workspace = true }
 movavg = { workspace = true }
 rand = { workspace = true }
 rand_chacha = { workspace = true }
 ring = { workspace = true }
-signal-hook = { workspace = true }
 
 [dev-dependencies]
 tempfile = { workspace = true }

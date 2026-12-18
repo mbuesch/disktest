@@ -213,14 +213,12 @@ version = "2.1.0"
 dependencies = [
  "anyhow",
  "chrono",
- "clap",
  "disktest-rawio",
  "libc",
  "movavg",
  "rand",
  "rand_chacha",
  "ring",
- "signal-hook",
  "tempfile",
 ]
 
